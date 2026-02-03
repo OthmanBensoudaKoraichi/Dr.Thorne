@@ -1,0 +1,11 @@
+school_id,neighborhood_code,school_type,free_lunch_rate
+SCH_00,SOUTH,middle,0.62
+SCH_01,NORTH,high,0.4
+SCH_02,NORTH,high,0.73
+SCH_03,WEST,high,0.73
+SCH_04,EAST,high,0.39
+SCH_05,NORTH,high,0.47
+SCH_06,CENTRAL,high,0.3
+SCH_07,EAST,middle,0.26
+SCH_08,NORTH,high,0.77
+SCH_09,CENTRAL,high,0.46

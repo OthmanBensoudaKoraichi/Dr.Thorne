@@ -1,0 +1,5 @@
+course_id,subject,weekly_hours_expected,core_subject
+MATH,Mathematics,5,True
+ENG,English,4,True
+SCI,Science,4,True
+HIST,History,3,True
